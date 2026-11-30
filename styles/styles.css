@@ -370,7 +370,7 @@
   background-color: var(--base-brown);
   background-image: url("../img/background-images/hero-mask.svg"), url("../img/background-images/index-background.jpg");
   background-repeat: no-repeat, no-repeat;
-  background-position: center bottom -1px, center;
+  background-position: center bottom, center;
   background-size: 100% 57px, cover;
 }
 
