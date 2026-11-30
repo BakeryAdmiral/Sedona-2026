@@ -11,7 +11,7 @@
   </head>
   <body class="page__body">
     <div class="page__wrapper">
-      <header class="page__header header">
+      <header class="page__header header" data-test="header">
         <div class="header__container">
           <a
             class="header__logo logo"
@@ -64,9 +64,9 @@
         </div>
       </header>
 
-      <main class="main-inner main-container">
+      <main class="main-inner main-container" data-test="main">
         <section class="catalog">
-          <div class="catalog__filter-container">
+          <div class="catalog__filter-container" data-test="filter">
 
             <h1 class="catalog__title">Гостиницы Седоны</h1>
             <ul class="breadcrumbs">
@@ -173,7 +173,7 @@
               </form>
           </div>
 
-          <div class="catalog__sorting sorting">
+          <div class="catalog__sorting sorting" data-test="catalog">
             <div class="sorting__menu">
               <h2 class="visually-hidden">Список гостиниц</h2>
               <p class="sorting__bar">Найдено гостиниц: <span class="sorting__count">38</span></p>
@@ -302,7 +302,7 @@
           </div>
         </section>
 
-        <section class="subscribe subscribe--catalog">
+        <section class="subscribe subscribe--catalog" data-test="subscribe">
           <h2 class="visually-hidden">Подписка</h2>
           <div class="subscribe__container">
             <p class="subscribe__heading">Подпишитесь на рассылку</p>
@@ -319,7 +319,7 @@
 
     </main>
 
-      <footer class="page__footer footer">
+      <footer class="page__footer footer" data-test="footer">
         <div class="footer__container">
           <ul class="footer__social social">
             <li class="social__item">

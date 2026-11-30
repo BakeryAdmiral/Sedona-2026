@@ -732,7 +732,7 @@
 .social {
   display: flex;
   flex-wrap: wrap;
-  max-width: 145px;
+  width: 145px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1234,7 +1234,7 @@
 .sorting__view {
   display: flex;
   flex-wrap: wrap;
-  max-width: 160px;
+  width: 160px;
   gap: 8px;
   margin: 0;
   padding: 0;
@@ -1302,6 +1302,7 @@
 }
 
 .card {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   align-items: center;
@@ -1317,6 +1318,16 @@
   grid-column: 1 / -1;
   text-decoration: none;
   color: var(--base-dark);
+}
+
+.card__link::before {
+  position: absolute;
+  display: block;
+  content: "";
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  height: 228px;
 }
 
 .card__title {
