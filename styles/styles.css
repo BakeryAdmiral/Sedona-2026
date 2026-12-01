@@ -468,7 +468,7 @@
 }
 
 .features__content {
-  padding: 85px;
+  padding: 83px;
   padding-top: 112px;
 }
 
@@ -819,7 +819,7 @@
 .catalog__filter-container {
   padding: 35px 70px 70px;
 
-  background-color: var(--base-blue);
+  background-color: var(--text-dark);
   background-image: url("../img/background-images/catalog-filter-background.jpg");
   background-repeat: no-repeat;
   background-size: 100% 100%;
@@ -983,7 +983,7 @@
   top: 0;
   left: 0;
 
-  background-image: url("../img/icons/Tick.svg");
+  background-image: url("../img/icons/tick.svg");
   background-position: center;
   background-size: 13px 10px;
   background-repeat: no-repeat;
@@ -1234,7 +1234,7 @@
 .sorting__view {
   display: flex;
   flex-wrap: wrap;
-  width: 160px;
+  min-width: 160px;
   gap: 8px;
   margin: 0;
   padding: 0;
@@ -1277,15 +1277,15 @@
 }
 
 .sorting__view-item--cards {
-  background-image: url("../img/icons/View-icon-1.svg");
+  background-image: url("../img/icons/view-icon-1.svg");
 }
 
 .sorting__view-item--slides {
-  background-image: url("../img/icons/View-icon-2.svg");
+  background-image: url("../img/icons/view-icon-2.svg");
 }
 
 .sorting__view-item--list {
-  background-image: url("../img/icons/View-icon-3.svg");
+  background-image: url("../img/icons/view-icon-3.svg");
 }
 
 .cards {
@@ -1425,7 +1425,7 @@
 }
 
 .pagination__item {
-  width: 60px;
+  min-width: 60px;
   height: 60px;
 }
 

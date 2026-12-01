@@ -226,7 +226,7 @@
             <div class="modal__form-wrapper">
               <label class="modal__form-label" for="check-in">Дата заезда:</label>
               <div class="modal__form-input-wrapper">
-                <input class="modal__form-input" id="check-in" type="text" value="27 апреля 2020" placeholder="Укажите дату">
+                <input class="modal__form-input" id="check-in" type="text" value="27 апреля 2020" placeholder="Укажите дату" required>
                 <span class="modal__form-info modal__form-info--error">Мы не можем отправить вас в прошлое.</span>
               </div>
             </div>
@@ -234,7 +234,7 @@
             <div class="modal__form-wrapper">
               <label class="modal__form-label" for="check-out">Дата выезда:</label>
               <div  class="modal__form-input-wrapper">
-                <input class="modal__form-input" id="check-out" type="text" value="1 сентября 2021" placeholder="Укажите дату">
+                <input class="modal__form-input" id="check-out" type="text" value="1 сентября 2021" placeholder="Укажите дату" required>
                 <span class="modal__form-info">На эти даты есть свободные номера. Пока есть.</span>
               </div>
             </div>
@@ -249,7 +249,7 @@
                       <path d="M0 0L0 2L14 2V0L0 0Z" fill="currentColor"/>
                     </svg>
                   </button>
-                  <input class="form-counter__input" type="number" name="adult" id="adult" value="2" min="1" step="1">
+                  <input class="form-counter__input" type="number" name="adult" id="adult" value="2" min="1" step="1" required>
                   <button class="form-counter__button form-counter__button--increase" type="button">
                     <span class="visually-hidden">Увеличить количество</span>
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
