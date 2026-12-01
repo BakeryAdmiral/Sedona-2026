@@ -983,7 +983,7 @@
   top: 0;
   left: 0;
 
-  background-image: url("../img/icons/tick.svg");
+  background-image: url("../img/icons/checkbox-tick.svg");
   background-position: center;
   background-size: 13px 10px;
   background-repeat: no-repeat;
@@ -1277,15 +1277,15 @@
 }
 
 .sorting__view-item--cards {
-  background-image: url("../img/icons/view-icon-1.svg");
+  background-image: url("../img/icons/view-icon-table.svg");
 }
 
 .sorting__view-item--slides {
-  background-image: url("../img/icons/view-icon-2.svg");
+  background-image: url("../img/icons/view-icon-slideshow.svg");
 }
 
 .sorting__view-item--list {
-  background-image: url("../img/icons/view-icon-3.svg");
+  background-image: url("../img/icons/view-icon-list.svg");
 }
 
 .cards {
